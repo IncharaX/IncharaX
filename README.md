@@ -12,7 +12,7 @@ I turn ideas into things people can actually use.
 🤖 Exploring the world of AI
 🚀 Open to Internship Opportunities
 
-\
+
 
 
 ---
