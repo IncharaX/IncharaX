@@ -1,52 +1,118 @@
 # Hey, I'm Inchara 👋
 
-🎓 3rd Year Computer Science Engineering Student  
-💻 Full-Stack Developer • AI/ML Enthusiast  
-🚀 Open to Internship Opportunities
+### `Computer Science Student` · `Full-Stack Developer` · `AI/ML Explorer`
+
+Building things, breaking things, and figuring out how to make them better.
+
+- 🎓 3rd Year CSE Student
+- 💻 Full-Stack Development
+- 🤖 Exploring AI Engineering & LLMs
+- 🚀 Open to Internship Opportunities
 
 ---
 
-### 🔭 Featured Projects
+### ⚡ What I've Been Building
 
-**🤖** [**AI Knowledge Assistant**](https://github.com/IncharaX/ai-knowledge-assistant)  
-RAG-based AI assistant with PDF processing, hybrid retrieval, BM25, RRF, cross-encoder reranking, and grounded responses.  
-🌐 Live: [airy-purpose-production-8884.up.railway.app](https://airy-purpose-production-8884.up.railway.app/)
+<table>
+<tr>
+<td width="50%">
 
-**🔌** [**GitHub MCP Server**](https://github.com/IncharaX/mcp-github-server)  
-An MCP server that lets AI assistants read and write to real GitHub repositories — retrieve PR details, comment on PRs, and create issues — with a confirm-before-write safety step so nothing gets posted without approval.
+### 🤖 [AI Knowledge Assistant](https://github.com/IncharaX/ai-knowledge-assistant)
 
-**🎤** [**PrepMate AI**](https://github.com/IncharaX/prepmate-ai)
-A free mock interview coaching app for students from Tier-2/3 colleges in India. Built with Next.js 14 (App Router), MongoDB, Firebase Auth, and OpenRouter (Llama 3.1).
-🌐 Live: [prepmate-1k2hgj7d-inchara-n-k-s-projects.vercel.app](https://prepmate-1k2hgj7d-inchara-n-k-s-projects.vercel.app/)
+RAG-powered PDF assistant.
+
+`FastAPI` `Next.js` `ChromaDB`
+
+Hybrid search · BM25 · RRF · Reranking
+
+[🌐 Live Demo](https://airy-purpose-production-8884.up.railway.app/)
+
+</td>
+<td width="50%">
+
+### 🔌 [GitHub MCP Server](https://github.com/IncharaX/mcp-github-server)
+
+Connect AI assistants to GitHub.
+
+`Node.js` `TypeScript` `MCP`
+
+PR insights · Issue creation · Safe write operations
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🎤 [PrepMate AI](https://github.com/IncharaX/prepmate-ai)
+
+AI mock interview coach for students.
+
+`Next.js` `MongoDB` `Firebase` `Llama 3.1`
+
+[🌐 Live Demo](https://prepmate-1k2hgj7d-inchara-n-k-s-projects.vercel.app/)
+
+</td>
+<td width="50%">
+
+### 💡 More Coming Soon...
+
+Always experimenting with new ideas, tools and technologies.
+
+</td>
+</tr>
+</table>
 
 ---
 
-### 🛠️ Tech Stack
+### 🧰 Tech Arsenal
 
-**Languages:** Java • Python • JavaScript • TypeScript
+**Languages**
 
-**Frontend:** React.js • Next.js • HTML • CSS • Tailwind CSS • shadcn/ui
+`Java` `Python` `JavaScript` `TypeScript`
 
-**Backend:** Node.js • Express.js • REST APIs
+**Frontend**
 
-**Database:** MongoDB • PostgreSQL • Drizzle ORM
+`React` `Next.js` `HTML` `CSS` `Tailwind CSS` `shadcn/ui`
 
-**AI & LLM:** RAG • Embeddings • BM25 • Hybrid Retrieval • RRF • Reranking • MCP
+**Backend & Database**
 
-**Tools:** Git • GitHub • Postman • Vercel • Clerk
+`Node.js` `Express.js` `REST APIs` `MongoDB` `PostgreSQL` `Drizzle ORM`
+
+**AI Engineering**
+
+`RAG` `LLMs` `Embeddings` `BM25` `Hybrid Retrieval` `RRF` `Reranking` `MCP`
+
+**Tools**
+
+`Git` `GitHub` `Postman` `Vercel` `Clerk`
 
 ---
 
-### 🌱 Currently
+### 🌱 Currently Exploring
 
-- Building full-stack and AI-powered projects
-- Practicing DSA & problem solving
-- Exploring AI engineering, RAG pipelines, MCP servers & AI tool-calling workflows
+- ⚙️ Building full-stack applications
+- 🧠 AI agents, MCP & tool-calling workflows
+- 📚 DSA & problem solving
+- ☁️ DevOps and AWS
 
 ---
 
-### 📫 Connect
+### 📊 GitHub Activity
 
-🔗 LinkedIn: [inchara-n-k](https://www.linkedin.com/in/incharank)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=IncharaX&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IncharaX&layout=compact&theme=tokyonight&hide_border=true" height="160" />
+</p>
 
-⭐ Always Learning. Always Building.
+---
+
+### 🤝 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/incharank)
+[![GitHub](https://img.shields.io/badge/GitHub-IncharaX-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IncharaX)
+
+---
+
+<p align="center">
+  <i>"Less scrolling, more building."</i> ✨
+</p>
