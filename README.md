@@ -17,157 +17,110 @@ I turn ideas into things people can actually use.
 
 🚀 **Open to:** Internship Opportunities
 
-\
-
-
 ---
 
-## ✧ A little about what I do
+### ⚡ What I've Been Building
 
-```js
-const inchara = {
-  interests: ["Full-Stack", "AI Engineering", "Developer Tools"],
-  building: ["Web Apps", "AI-powered Products"],
-  exploring: ["RAG", "MCP", "AI Agents", "AWS"],
-  mindset: "Learn → Build → Improve → Repeat"
-};
-```
+<table>
+<tr>
+<td width="50%">
 
----
+### 🤖 [AI Knowledge Assistant](https://github.com/IncharaX/ai-knowledge-assistant)
 
-## ✦ Things I've built
-
-\<table> \<tr> \<td width="50%" valign="top">
-
-### 🤖 AI Knowledge Assistant
-
-[Repository ↗](https://github.com/IncharaX/ai-knowledge-assistant)
-
-RAG-powered PDF assistant with grounded answers.
-
-- Hybrid retrieval
-- BM25 + RRF
-- Cross-encoder reranking
-- Source citations
+RAG-powered PDF assistant.
 
 `FastAPI` `Next.js` `ChromaDB`
 
+Hybrid search · BM25 · RRF · Reranking
+
 [🌐 Live Demo](https://airy-purpose-production-8884.up.railway.app/)
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%">
 
-### 🔌 GitHub MCP Server
+### 🔌 [GitHub MCP Server](https://github.com/IncharaX/mcp-github-server)
 
-[Repository ↗](https://github.com/IncharaX/mcp-github-server)
-
-Connect AI assistants to real GitHub workflows.
-
-- Retrieve PR details
-- Comment on PRs
-- Create GitHub issues
-- Confirm-before-write safety
+Connect AI assistants to GitHub.
 
 `Node.js` `TypeScript` `MCP`
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+PR insights · Issue creation · Safe write operations
 
-### 🎤 PrepMate AI
+</td>
+</tr>
+<tr>
+<td width="50%">
 
-[Repository ↗](https://github.com/IncharaX/prepmate-ai)
+### 🎤 [PrepMate AI](https://github.com/IncharaX/prepmate-ai)
 
-AI mock interview coach built with students in mind.
+AI mock interview coach for students.
 
-- Mock interview practice
-- AI-generated feedback
-- Designed for Tier-2/3 college students
-
-`Next.js` `MongoDB` `Firebase Auth` `Llama 3.1`
+`Next.js` `MongoDB` `Firebase` `Llama 3.1`
 
 [🌐 Live Demo](https://prepmate-1k2hgj7d-inchara-n-k-s-projects.vercel.app/)
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%">
 
-### 🧪 What's next?
+### 💡 More Coming Soon...
 
-Always experimenting with new ideas.
+Always experimenting with new ideas, tools and technologies.
 
-Currently exploring AI workflows, intelligent tools and useful developer experiences.
-
-`Ideas` `Experiments` `Side Projects`
-
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
-## ✧ My Toolbox
+### 🧰 Tech Arsenal
 
 **Languages**
 
-
-
-\
-
+`Java` `Python` `JavaScript` `TypeScript`
 
 **Frontend**
 
-
-
-
-
-\
-
+`React` `Next.js` `HTML` `CSS` `Tailwind CSS` `shadcn/ui`
 
 **Backend & Database**
 
-
-
-
-\
-
+`Node.js` `Express.js` `REST APIs` `MongoDB` `PostgreSQL` `Drizzle ORM`
 
 **AI Engineering**
 
+`RAG` `LLMs` `Embeddings` `BM25` `Hybrid Retrieval` `RRF` `Reranking` `MCP`
 
+**Tools**
 
-
-
-\
-
-
-**Tools & Platforms**
-
-
-
-
-\
-
+`Git` `GitHub` `Postman` `Vercel` `Clerk`
 
 ---
 
-## ✦ Currently in my lab
+### 🌱 Currently Exploring
 
-- 🧠 Exploring AI Agents, MCP & tool-calling
-- 🔍 Experimenting with advanced RAG pipelines
-- ☁️ Learning AWS & DevOps
-- 💡 Building projects and practicing DSA
-
----
-
-## ✧ GitHub Corner
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=IncharaX&show_icons=true&hide_border=true&bg_color=1e1e2e&title_color=cba6f7&icon_color=f38ba8&text_color=cdd6f4&rank_icon=github](https://github-readme-stats.vercel.app/api?username=IncharaX\&show_icons=true\&hide_border=true\&bg_color=1e1e2e\&title_color=cba6f7\&icon_color=f38ba8\&text_color=cdd6f4\&rank_icon=github)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=IncharaX&layout=compact&hide_border=true&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4](https://github-readme-stats.vercel.app/api/top-langs/?username=IncharaX\&layout=compact\&hide_border=true\&bg_color=1e1e2e\&title_color=cba6f7\&text_color=cdd6f4)" height="165" />
-\</p>
+- ⚙️ Building full-stack applications
+- 🧠 AI agents, MCP & tool-calling workflows
+- 📚 DSA & problem solving
+- ☁️ DevOps and AWS
 
 ---
 
-## ✦ Let's Connect
+### 📊 GitHub Activity
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/incharank](https://www.linkedin.com/in/incharank)">     \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s_Connect-1e1e2e?style=for-the-badge&logo=linkedin&logoColor=89b4fa" />   \</a>   \<a href="[https://github.com/IncharaX](https://github.com/IncharaX)">     \<img src="[https://img.shields.io/badge/GitHub-Explore_My_Work-1e1e2e?style=for-the-badge&logo=github&logoColor=cba6f7](https://img.shields.io/badge/GitHub-Explore_My_Work-1e1e2e?style=for-the-badge\&logo=github\&logoColor=cba6f7)" />   \</a> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=IncharaX&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IncharaX&layout=compact&theme=tokyonight&hide_border=true" height="160" />
+</p>
 
-\<p align="center">   ✦ \<i>Curious mind. Endless tabs. One more project.\</i> ✦ \</p>
+---
+
+### 🤝 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/incharank)
+[![GitHub](https://img.shields.io/badge/GitHub-IncharaX-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IncharaX)
+
+---
+
+<p align="center">
+  <i>"Less scrolling, more building."</i> ✨
+</p>
